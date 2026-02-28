@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Comments-Cricket</title>
+    <link rel="stylesheet" href="comments.css"> 
+    <link rel="stylesheet" href="footer.css">
+    <link rel="stylesheet" href="nav.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id=navbar class="Navbar">
+    <a href="Home.html">
+               <img class="logo" src="IMG/logo_1.jpg" alt="Logo">
+    </a>
+    <ul id="navlist">
+        <li><a href="store.html">Shop</a></li>
+        <li><a href="comments.html">Comments</a></li>
+        <li><a href="sitemap.html">Site Map</a></li>
+        <li><a href="quiz.html">Quiz</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="about.html">Team</a></li>
+        <li><a href="additionalInfo.html">Additional Info</a></li>
+        
+   </ul>
+</div><br><br>
+
+
+<div class="container">
+    <form
+      name="myform"
+      action="mailto:vyishnavan.20221257@iit.ac.lk"
+      method="post"
+      enctype="text/plain"
+      onsubmit="return validation()"
+    >
+      <label for="first_name"><b>YOUR NAME</b></label>
+      <input
+        type="text"
+        name="first_name"
+        placeholder="Enter Your Name"
+        id="first_name"
+        required
+     >
+      <label for="email"><b>YOUR E-MAIL ID</b></label>
+      <input
+        type="email"
+        name="email"
+        placeholder="Enter Your Email"
+        id="email"
+        required
+     >
+      <label for="Any Feedback"><b>YOUR FEEDBACK</b></label>
+      <textarea
+        name="Any Feedback"
+        placeholder="Enter Your Comment"
+        cols="22"
+        rows="5"
+        id="msg"
+        required
+      ></textarea>
+      <label><b>PLEASE RATE OUR WEBSITE WITH YOUR USER EXPERIENCE</b></label
+      ><br>
+      <table>
+        <tr>
+          <td class="rate">Very Bad</td>
+          <td class="rate">Bad</td>
+          <td class="rate">Fair</td>
+          <td class="rate">Good</td>
+          <td class="rate">Very Good</td>
+        </tr>
+        <tr>
+          <td>
+            <input
+              type="radio"
+              name="rate"
+              value="Very Bad"
+              id="verybad"
+              required
+           >
+          </td>
+          <td>
+            <input type="radio" name="rate" value="Bad" id="bad" required>
+          </td>
+          <td>
+            <input type="radio" name="rate" value="Fair" id="fair" required>
+          </td>
+          <td>
+            <input type="radio" name="rate" value="Good" id="good" required>
+          </td>
+          <td>
+            <input
+              type="radio"
+              name="rate"
+              value="Very Good"
+              id="verygood"
+              required
+           >
+          </td>
+        </tr>
+      </table>
+      <button class="submit" value="Send">Submit</button>
+    </form>
+  </div>
+  <footer>
+    <div class="footer">
+        <div class="footer-container"> 
+            <h3 class="copyright">Copyright &copy; 2023. All Rights Reserved.</h3>
+        </div>
+    </div>
+    <div class="footer-container">
+        <span id="page_editor">
+            <div class="page-editor">
+                <a href="Vyishnavan.html">Page Editor</a>
+            </div>
+        </span>   
+    </div>
+    
+   </footer>
+
+
+
+  <script>
+			
+
+		   
+    function check(myForm){
+    let myName=myForm.name.value;
+    let myMail=myForm.mail.value;
+    let myQuery=myForm.query.value;
+    let radioValue=getRadioValue(myForm.subject);
+    
+    
+      if(myName==""){
+       alert("Hey you didn't write your name!");
+       
+      }else if(myMail==""){
+      alert("Hey you didn't write your E-mail!");
+      
+      }else if(myQuery==""){
+      alert("Hey you didn't write your query!");
+      
+      }else {
+         
+        document.getElementById("container").style.display = "none";				  
+        document.getElementById("summary").style.display = "block";
+        
+        document.getElementById("names").innerHTML = "Name: "+myName;
+        document.getElementById("mails").innerHTML = "E-mail: "+myMail;
+        document.getElementById("subjects").innerHTML = "Subject: "+radioValue;
+        document.getElementById("querys").innerHTML = "Query: "+myQuery;
+        
+        
+        
+        
+     }
+     }
+    
+    function getRadioValue( RadioArray ){
+      for( let i=0; i<RadioArray.length; i++){
+       if( RadioArray[i].checked){
+         return RadioArray[i].value;
+       }
+      }
+      return "";
+      
+    }
+    function edit(){
+     document.getElementById("summary").style.display = "none";
+     document.getElementById("container").style.display = "block";
+     
+    }
+   
+      
+
+
+</script>
+
+
+
+    
+</body>
+</html>

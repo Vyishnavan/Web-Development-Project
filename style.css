@@ -1,0 +1,432 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+body{
+	margin:0;
+	background-color:#c5c2c0;
+	padding:0;
+
+	 
+	 
+}
+	 
+h1{
+  color: #4d4b4b;
+  font-family: 'Exo', sans-serif;
+  font-size: 44pt;
+  font-weight: normal;
+  line-height: 112px;
+  text-transform: uppercase;
+  text-align: center;
+  padding: -4% 0 8% 0;
+  mix-blend-mode: multiply;
+}
+
+
+h2 {
+  color: #4d4b4b;
+  font-family: 'Exo', sans-serif;
+  font-size: 32pt;
+  font-weight: normal;
+  line-height: 55px;
+  text-transform: uppercase;
+  text-align: center;
+  padding: 0% 0 4% 0;
+  mix-blend-mode: multiply;
+}
+
+
+h4 {
+  color: #4d4b4b; 
+  font-family: 'Exo', sans-serif; 
+  font-size: 15pt; 
+  font-weight: normal; 
+  line-height: 45px;  
+  text-transform: uppercase; 
+  text-align: start; 
+  mix-blend-mode: multiply;
+
+}
+
+p {
+  color: #4d4b4b; 
+  font-family: Verdana, Geneva, Tahoma, sans-serif; 
+  font-size: 13pt; 
+  font-weight: thin; 
+  line-height: 30px;   
+  text-align: start; 
+  padding: 3% 0 0% 5%;
+  mix-blend-mode: multiply;
+  word-wrap: normal;
+  width: 90%;
+
+}
+
+/*--------------------------landing page header background image--------------------------*/
+
+.headerGallery{
+  position: relative;
+  display: flex;
+  align-items: center;
+  height: 100vh;
+  background-image: url("IMG/back_1.jpg");
+  background-size: 100%;
+  background-position: inherit;
+}
+
+/*--------------------------About Basketball container & its elements styling--------------------------*/
+.aboutBBContainer{
+  display: flex;
+  flex-direction:column;
+  width:100%;
+}
+
+.aboutBBContainer .aboutBB{
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  width:100%;
+}
+
+
+
+.aboutBBContainer .aboutBB .imageBox img{
+  display: flex;
+  width: 100%;
+}
+
+.aboutBBContainer .aboutBB .textBox{
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+  width: 250%;
+  background-color: #e7e6e6;
+  
+}
+
+/*--------------------------Read More Action Button Styling--------------------------*/
+
+.aboutBBContainer .aboutBB .textBox .aboutBBbtn{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 10%;
+  background-color: gray;
+  padding: 10px 10px;
+  font-size: 12pt;
+  margin: 7% 0 5% 5%;
+  
+}
+
+.aboutBBContainer .aboutBB .textBox .aboutBBbtn a{
+  font-family: 'Helvetica Neue', sans-serif;
+  text-decoration:none;
+  color: #fff;
+}
+
+/*--------------------------Button Styling--------------------------*/
+
+.bottombuttons{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  margin: 2% 0 2% 0;
+  width: 80%;
+}
+
+.centrbtn{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+}
+
+.rightcornbtn{
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+
+}
+
+.view{
+  text-align:center;
+  padding:8px;
+  margin-top: 5%;
+}
+
+.scrollup{
+  text-align:center;
+  padding:8px;
+  margin-top: 5%;
+}
+
+.view a{
+  text-decoration: none;
+  margin: 0 0 0 0;
+  padding:15px;
+  border:none;
+  background-color: gray;
+  color:white;
+  width: 100%;
+  font-family: 'Helvetica Neue', sans-serif;
+}
+
+.scrollup a{
+  text-decoration: none;
+  margin: 0 0 0 0;
+  padding:15px;
+  border:none;
+  background-color: gray;
+  color:white;
+  width: 100%;
+  font-family: 'Helvetica Neue', sans-serif;
+  position: relative;
+}
+
+.view a:hover,
+.scrollup a:hover{
+ background-color:rgb(80, 80, 80);
+}
+
+
+/*--------------------------Hall Of Fame container and elements styling--------------------------*/
+
+.containerClip{
+  display:flex;
+  align-items: center;
+  justify-content: space-evenly;
+  flex-direction: column;
+  width: 100%;
+  margin: 0 0 4% 0;
+}
+
+
+.containerClip .halloffamecontainer{
+  display:flex;
+  justify-content: space-evenly;
+  flex-direction: column;
+  width:70%;
+}
+
+.halloffamecontainer .row{
+  display:flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: row;
+  gap:4%;
+}
+
+.halloffamecontainer .row2{
+  display:flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: row;
+  padding: 3% 0 0 0;
+  gap:4%;
+}
+
+.halloffamecontainer .row .column{
+  display:flex;
+  box-shadow: 5px 3px 23px rgba(0,0,0,0.25);
+}
+
+.halloffamecontainer .row .column img{
+  height: 250px;
+  object-fit: cover;
+  object-position: 0px -20px;
+  background-color: #fff;
+  /* border-radius: 100%; */
+}
+
+.halloffamecontainer .row2 .column{
+  display:flex;
+  box-shadow: 5px  3px 23px rgba(0,0,0,0.25);
+}
+
+.halloffamecontainer .row2 .column img{
+  height: 250px;
+  object-fit: cover;
+  /* object-position: 0px -20px; */
+}
+
+/*--------------------------Hall Of Fame descriptor styling--------------------------*/
+
+.halloffamecontainer .hofTextrow{
+  display:flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
+  width:100%;
+  gap:4%;
+}
+
+.halloffamecontainer .hofTextrow .tagnstats{
+  display:flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: column;
+  width:200px;
+  /* background-color: #f0803f; */
+  padding: 0 0 2% 0;
+  /* border-bottom-right-radius: 5% 7%;
+  border-bottom-left-radius: 5% 7%; */
+  /* box-shadow: 5px 3px 23px rgba(0,0,0,0.25); */
+}
+
+.halloffamecontainer .hofTextrow .hofText{
+  display:flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.hoftag{
+  color: #f0803f; 
+  font-family: 'Exo', sans-serif; 
+  font-size: 13pt; 
+  font-weight: normal; 
+  line-height: 50px;  
+  text-transform: uppercase; 
+  text-align: center; 
+  width:250px;
+  /* mix-blend-mode: multiply; */
+  padding: 6% 0 0 0;
+  letter-spacing: 1px;
+  
+}
+
+.hofText li{
+  list-style-type: none;
+  display: flex;
+  flex-direction: column;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 10.5pt;
+  color:gray;
+  text-align:center;
+}
+
+/*--------------------------NBA Teams container and elements styling--------------------------*/
+
+.icon{
+  width:100%;
+}
+
+.containerClip2{
+  margin: 0 0 0 0;
+  display:flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  width:100%;
+  background-color: #e7e6e6;
+  padding: 4% 0 5% 0;
+}
+
+.containerClip2 .nbaTeamsContainer{
+  display:flex;
+  flex-direction: row;
+  justify-content: center;
+  width: 50%;
+  flex-wrap: wrap;
+  row-gap: 70px;
+  column-gap: 80px;
+  margin: 5% 0 0 0;
+}
+
+.containerClip2 .nbaTeamsContainer .column{
+  display:flex;
+  align-items: center;
+  justify-content: center;
+  width:7%;
+
+}
+
+/*--------------------------Products Bar--------------------------*/
+
+.flex-container-container{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width:100%;
+  padding: 0 0 0 0;
+}
+
+.flex-container-container .flex-container {
+  display:flex;
+  justify-content: space-evenly;
+  flex-direction: row;
+  width:80%;
+}
+
+.flex-container .flex-child {
+  flex: 1;
+  /* border: 1px solid black; */
+  margin:10px;
+  border-radius:10px;
+  width:100%;
+  
+  
+}
+
+.flex-container .flex-child .card {
+  
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 5px 5px 23px rgba(0,0,0,0.25);
+  max-width: 100%;
+  text-align: center;
+  font-family: arial;
+  height: 360px;
+  padding: 20px 0px 20px 0px;
+}
+.productInfo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 7px;
+  width: 85%;
+}
+
+.flex-container .flex-child .card img {
+  mix-blend-mode: multiply;
+  padding: 0px 0 20px 0;
+  max-height: 100px;
+  min-height: 100px;
+}
+
+.flex-container .flex-child .card .price {
+  color: grey;
+  font-size: 18px;
+  text-align:center;
+}
+
+.flex-container .flex-child .card button {
+
+  border: none;
+  padding: 10px 0 10px 0;
+  color: white;
+  background-color: #f0803f;
+  text-align: center;
+  width: 155px;
+  font-size: 18px;
+  border-radius:5px;
+}
+
+.flex-container .flex-child .card button:hover {
+  opacity: 0.7;
+}
+
+.flex-container .flex-child .card p{
+  text-align:center;
+  font-size:15px;
+}

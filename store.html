@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Products Page</title>
+        <link rel="stylesheet" href="store.css" />
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="nav.css">
+        <link rel="stylesheet" href="footer.css">
+        <script src="store.js" async></script>
+    </head>
+    <body>
+
+        <div class="Navbar" id="navbar">
+            <a href="Home.html">
+                <img class="logo" src="IMG/logo_1.jpg" alt="Logo">
+            </a>
+            <ul id="navlist">
+                <a href="store.html">Shop</a>
+                <a href="comments.html">Comments</a>
+                <a href="sitemap.html">Sitemap</a>
+                <a href="quiz.html">Quiz</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="about.html">About us</a>
+                <a href="additionalInfo.html">Additional Info</a>
+            </ul>
+        </div>
+        
+        <header class="main-header">
+            
+            <h1 class="band-name band-name-large">Products Store</h1>
+        </header>
+        <section class="container content-section">
+            <h2 class="section-header">Essentials</h2>
+            <div class="shop-items">
+                <div class="shop-item">
+                    <span class="shop-item-title">MRF Cricket Bat</span>
+                    <img class="shop-item-image" src="IMG/shop_1.avif">
+                    <div class="shop-item-details">
+                        <span class="shop-item-price">$ 100.00</span>
+                        <button class="btn btn-primary shop-item-button" type="button">ADD TO CART</button>
+                    </div>
+                </div>
+                <div class="shop-item">
+                    <span class="shop-item-title">Cricket ball</span>
+                    <img class="shop-item-image" src="IMG/shop_2.jpg">
+                    <div class="shop-item-details">
+                        <span class="shop-item-price">$ 35.00</span>
+                        <button class="btn btn-primary shop-item-button"type="button">ADD TO CART</button>
+                    </div>
+                </div>
+                <div class="shop-item">
+                    <span class="shop-item-title">MASURI Cricket helmet</span>
+                    <img class="shop-item-image" src="IMG/shop_3.jpeg">
+                    <div class="shop-item-details">
+                        <span class="shop-item-price">$ 45.00</span>
+                        <button class="btn btn-primary shop-item-button" type="button">ADD TO CART</button>
+                    </div>
+                </div>
+                <div class="shop-item">
+                    <span class="shop-item-title">SF Cricket Pads</span>
+                    <img class="shop-item-image" src="IMG/shop_4.jpg">
+                    <div class="shop-item-details">
+                        <span class="shop-item-price">$ 60.00 </span>
+                        <button class="btn btn-primary shop-item-button" type="button">ADD TO CART</button>
+                    </div>
+                </div>
+                <div class="shop-item">
+                    <span class="shop-item-title">Sri Lanka Cricket jersey</span>
+                    <img class="shop-item-image" src="IMG/shop_5.jpg">
+                    <div class="shop-item-details">
+                        <span class="shop-item-price">$ 24.00</span>
+                        <button class="btn btn-primary shop-item-button" type="button">ADD TO CART</button>
+                    </div>
+                </div>
+                <div class="shop-item">
+                    <span class="shop-item-title">DSC Hand Batting Gloves</span>
+                    <img class="shop-item-image" src="IMG/shop_6.jpg">
+                    <div class="shop-item-details">
+                        <span class="shop-item-price">$ 21.00</span>
+                        <button class="btn btn-primary shop-item-button" type="button">ADD TO CART</button>
+                    </div>
+                </div>
+                <div class="shop-item">
+                    <span class="shop-item-title">GM Cricket stumps </span>
+                    <img class="shop-item-image" src="IMG/shop_7.jpg">
+                    <div class="shop-item-details">
+                        <span class="shop-item-price">$ 73.00</span>
+                        <button class="btn btn-primary shop-item-button" type="button">ADD TO CART</button>
+                    </div>
+                </div>
+                <div class="shop-item">
+                    <span class="shop-item-title">DSC Cricket shoes</span>
+                    <img class="shop-item-image" src="IMG/shop_8.jpg">
+                    <div class="shop-item-details">
+                        <span class="shop-item-price">$ 31</span>
+                        <button class="btn btn-primary shop-item-button" type="button">ADD TO CART</button>
+                    </div>
+                </div>
+                <div class="shop-item">
+                    <span class="shop-item-title">SG Abdominal Guard</span>
+                    <img class="shop-item-image" src="IMG/shop_9.jpeg">
+                    <div class="shop-item-details">
+                        <span class="shop-item-price">$ 13.00</span>
+                        <button class="btn btn-primary shop-item-button" type="button">ADD TO CART</button>
+                    </div>
+                </div>
+                <div class="shop-item">
+                    <span class="shop-item-title">DSC Cricket bag</span>
+                    <img class="shop-item-image" src="IMG/shop_10.jpg">
+                    <div class="shop-item-details">
+                        <span class="shop-item-price">$ 11.00</span>
+                        <button class="btn btn-primary shop-item-button" type="button">ADD TO CART</button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+        
+        <section class="container content-section">
+            <h2 class="section-header">CART</h2>
+            <div class="cart-row">
+                <span class="cart-item cart-header cart-column">ITEM</span>
+                <span class="cart-price cart-header cart-column">PRICE</span>
+                <span class="cart-quantity cart-header cart-column">QUANTITY</span>
+            </div>
+            <div class="cart-items">
+            </div>
+            <div class="cart-total">
+                <strong class="cart-total-title">Total</strong>
+                <span class="cart-total-price">$0</span>
+            </div>
+            <button class="btn btn-primary btn-purchase" type="button">PURCHASE</button>
+            <h2 class="section-header">Payment Details</h2>
+            <form id="bank-details-form">
+            
+                   <label for="cardholder">Cardholder Name:</label>
+                   <input type="text" id="cardholder" required>
+
+                   <label for="card-number">Card Number:</label>
+                   <input type="text" id="card-number" required>
+
+                   <label for="cvv">CVV:</label>
+                   <input type="text" id="cvv" required>
+
+                   <label for="expiry-date">Exp Date:</label>
+                   <input type="text" id="expiry-date" required>
+                
+                <button type="submit" class="btn btn-primary" id="submit-payment-button">Submit Payment</button>
+            </form>
+            
+        </section>
+
+        <script>
+            document.addEventListener('DOMContentLoaded', displayPaymentDetails);
+    
+            function displayPaymentDetails() {
+                var paymentDetails = localStorage.getItem('paymentDetails');
+                if (paymentDetails) {
+                    paymentDetails = JSON.parse(paymentDetails);
+                    var paymentDetailsContainer = document.getElementById('payment-details-container');
+                    var detailsHTML = `
+                        <p><strong>Cardholder Name:</strong> ${paymentDetails.cardholder}</p>
+                        <p><strong>Card Number:</strong> ${paymentDetails.cardNumber}</p>
+                        <p><strong>CVV:</strong> ${paymentDetails.cvv}</p>
+                        <p><strong>Expiry Date:</strong> ${paymentDetails.expiryDate}</p>
+                    `;
+                    paymentDetailsContainer.innerHTML = detailsHTML;
+                } else {
+                    paymentDetailsContainer.innerHTML = '<p>No payment details found.</p>';
+                }
+            }
+        </script>
+
+		<footer>
+            <div class="footer">
+                <div class="footer-container"> 
+                    <h3 class="copyright">Copyright &copy; 2023. All Rights Reserved.</h3>
+                </div>
+            </div>
+            <div class="footer-container">
+                <span id="page_editor">
+                    <div class="page-editor">
+                        <a href="Vyishnavan.html">Page Editor</a>
+                    </div>
+                </span>   
+            </div>
+            
+        </footer>
+    </body>
+</html>
